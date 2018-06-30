@@ -4,7 +4,7 @@ vrchat-time-shadersはVRChatに時間に関係するちょっとしたオブジ�
 ## 使用方法
 1. `unity-packages/vrchat-time-shaders.unitypackage`をプロジェクトにインポートします。
     * 事前に`VRCSDK`フォルダがAssets直下にあることを確認してください。
-2. `vrchat-time-shaders/Prefabs/VTSWebPanel`プレハブをワールドに追加します。
+2. `vrchat-time-shaders/Prefabs/VTSWP`プレハブをワールドに追加します。
     * プレハブはプレイヤーに見えない・かつ遠すぎない箇所 (床の下や天井の上など) に配置してください。
     * プレハブ内のカメラとWebPanelの間に何か遮蔽物が入るとシェーダの動作が乱れるため、他のオブジェクトがめり込んでくるほうな場所は避けてください。
 3. 後述のお好きなプレハブをワールドに追加します。
