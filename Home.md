@@ -37,6 +37,8 @@ vrchat-time-shadersはVRChatに時間に関係するちょっとしたオブジ�
 3. 各種シェーダでRender Textureをサンプリング・計算することで時間情報をデコード
 
 ## API
+**エンドポイント: https://y23586.github.io/vrchat-time-shaders/api/v1/**
+
 * エンドポイントは幅・高さが100%の8x8格子画像 (正確には`<div>`の集合) を返す
 * 格子画像は`requestAnimationFrame`によって定期的に更新される
    * `requestAnimationFrame`の更新フレームレートは実装・環境依存
